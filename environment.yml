@@ -1,0 +1,14 @@
+name: ephys
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - matplotlib
+  - jupyterlab            # provides IPython (IPython.display.Image)
+  - pip
+  - pip:
+      - spikeinterface[full]   # si.full, motion, preprocessing, sorters
+      - kilosort               # Kilosort4 (pulls torch)
+      - meegkit                # dss_line_iter line/cardiac cleaning

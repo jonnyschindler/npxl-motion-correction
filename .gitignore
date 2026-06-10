@@ -1,0 +1,27 @@
+# Data lives outside git
+*.mat
+*.bin
+*.dat
+*.npy
+*.npz
+*.meta
+
+# SpikeInterface / Kilosort outputs
+si_motion_correction/
+sorting/
+analyzers/
+corrected_recordings/
+motion_objects/
+**/sorter_output/
+temp_wh.dat
+
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python env / OS junk
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+._*
